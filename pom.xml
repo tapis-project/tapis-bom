@@ -234,7 +234,6 @@
 
         <!-- LIBRARY Versions (in alphabetical order) -->
         <activemq-client.version>5.19.8</activemq-client.version>
-        <amqp-client.version>5.35.0</amqp-client.version>
         <apache-sshd.version>2.14.0</apache-sshd.version>
         <args4j.version>2.33</args4j.version>
         <com-opencsv.version>5.11.1</com-opencsv.version>
@@ -286,7 +285,7 @@
         <org.everit.json.schema.version>1.14.3</org.everit.json.schema.version>
         <p6spy.version>3.9.1</p6spy.version>
         <postgresql.version>42.7.12</postgresql.version>
-        <rabbitmq.version>5.38.0</rabbitmq.version>
+        <rabbitmq.version>5.39.0</rabbitmq.version>
         <shiro.version>3.0.0</shiro.version>
         <slf4j-api.version>2.0.11</slf4j-api.version>
         <snakeyaml.version>2.2</snakeyaml.version>
@@ -347,7 +346,7 @@
             <dependency>
                 <groupId>com.rabbitmq</groupId>
                 <artifactId>amqp-client</artifactId>
-                <version>${amqp-client.version}</version>
+                <version>${rabbitmq.version}</version>
             </dependency>
             <dependency>
                 <groupId>args4j</groupId>
